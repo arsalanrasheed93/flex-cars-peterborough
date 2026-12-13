@@ -79,24 +79,36 @@
         <div class="fleet-grid">
           <article class="car-card">
             <span class="seat-badge">5 Seater</span>
-            <img src="images/car-saloon.svg" alt="Illustration of a saloon car" width="220" height="100">
+            <figure class="car-photo">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Toyota_Corolla_(E210)_sedan_IMG_4190.jpg?width=640" alt="Toyota Corolla saloon" loading="lazy" width="640" height="400" onerror="this.onerror=null;this.src='images/car-saloon.svg';this.classList.add('fallback');this.nextElementSibling.hidden=true">
+              <figcaption><a href="https://commons.wikimedia.org/wiki/File:Toyota_Corolla_(E210)_sedan_IMG_4190.jpg" target="_blank" rel="noopener">Photo: Wikimedia Commons (credit &amp; licence)</a></figcaption>
+            </figure>
             <h3>Toyota Corolla</h3>
             <p>Smooth, quiet saloon. Ideal for up to 4 passengers and their luggage.</p>
             <p class="car-price">Standard airport fares</p>
+            <a href="#contact" class="btn btn-small book-car" data-car="Toyota Corolla (5 seater)">Book this car</a>
           </article>
           <article class="car-card">
             <span class="seat-badge">7 Seater</span>
-            <img src="images/car-mpv.svg" alt="Illustration of a people carrier" width="220" height="100">
+            <figure class="car-photo">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Honda_STEP_WGN_e-HEV_SPADA_(6AA-RP8).jpg?width=640" alt="Honda Stepwagon people carrier" loading="lazy" width="640" height="400" onerror="this.onerror=null;this.src='images/car-mpv.svg';this.classList.add('fallback');this.nextElementSibling.hidden=true">
+              <figcaption><a href="https://commons.wikimedia.org/wiki/File:Honda_STEP_WGN_e-HEV_SPADA_(6AA-RP8).jpg" target="_blank" rel="noopener">Photo: Wikimedia Commons (credit &amp; licence)</a></figcaption>
+            </figure>
             <h3>Honda Stepwagon</h3>
             <p>Spacious people carrier. Perfect for families and small groups.</p>
             <p class="car-price">Airport fare + £10</p>
+            <a href="#contact" class="btn btn-small book-car" data-car="Honda Stepwagon (7 seater) +£10">Book this car</a>
           </article>
           <article class="car-card">
             <span class="seat-badge">7 Seater</span>
-            <img src="images/car-mpv.svg" alt="Illustration of a people carrier" width="220" height="100">
+            <figure class="car-photo">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Toyota_VOXY_S-Z_2WD_(6BA-MZRA90W-BPXRH).jpg?width=640" alt="Toyota Voxy people carrier" loading="lazy" width="640" height="400" onerror="this.onerror=null;this.src='images/car-mpv.svg';this.classList.add('fallback');this.nextElementSibling.hidden=true">
+              <figcaption><a href="https://commons.wikimedia.org/wiki/File:Toyota_VOXY_S-Z_2WD_(6BA-MZRA90W-BPXRH).jpg" target="_blank" rel="noopener">Photo: Wikimedia Commons (credit &amp; licence)</a></figcaption>
+            </figure>
             <h3>Toyota Voxy</h3>
             <p>Roomy 7 seater with plenty of space for groups and extra bags.</p>
             <p class="car-price">Airport fare + £10</p>
+            <a href="#contact" class="btn btn-small book-car" data-car="Toyota Voxy (7 seater) +£10">Book this car</a>
           </article>
         </div>
         <p class="fare-note">Not sure which car you need? <a href="#contact">Tell us your group size</a> and we will suggest the best option.</p>
@@ -189,12 +201,14 @@
             </div>
           </div>
           <div class="form-row">
-            <label for="car">Car size</label>
-            <select id="car" name="Car size">
-              <option value="">Choose a car size</option>
-              <option>5 seater (Toyota Corolla)</option>
-              <option>7 seater (Honda Stepwagon / Toyota Voxy) +£10</option>
-              <option>Not sure</option>
+            <label for="car">Car</label>
+            <select id="car" name="Car">
+              <option value="">Choose a car</option>
+              <option>Toyota Corolla (5 seater)</option>
+              <option>Honda Stepwagon (7 seater) +£10</option>
+              <option>Toyota Voxy (7 seater) +£10</option>
+              <option>Any 7 seater +£10</option>
+              <option>No preference</option>
             </select>
           </div>
           <div class="form-row">
@@ -231,6 +245,12 @@
     } else if (next) {
       next.remove();
     }
+    // "Book this car" buttons pre-select that car in the booking form.
+    document.querySelectorAll('.book-car').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        document.getElementById('car').value = btn.getAttribute('data-car');
+      });
+    });
     document.getElementById('year').textContent = new Date().getFullYear();
   </script>
 </body>

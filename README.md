@@ -34,6 +34,11 @@ To change the destination address, edit the form's `action` in `index.html`.
 
 ## Fleet pictures
 
-The fleet section uses gold illustrations (`images/car-saloon.svg`, `images/car-mpv.svg`).
-To show real photos of your own cars, add them to `images/` (e.g. `corolla.jpg`) and change the matching
-`<img src="...">` in the `id="fleet"` section of `index.html`.
+Each fleet card shows a photo of that car model from Wikimedia Commons (freely licensed; the
+"Photo: Wikimedia Commons" link under each photo goes to its author and licence). These are stock
+photos of the model, not your own cars. If a photo can't load, the gold drawing in `images/` is shown instead.
+
+To use photos of your own cars, add them to `images/` (e.g. `corolla.jpg`), change the matching
+`<img src="...">` in the `id="fleet"` section of `index.html`, and delete the credit line under it.
+
+"Book this car" buttons jump to the form and pre-select that car.

@@ -191,16 +191,31 @@ a { color: var(--gold-light); }
   background: var(--panel);
   border: 1px solid rgba(212, 175, 55, 0.3);
   border-radius: var(--radius);
-  padding: 2.5rem 1.8rem 2rem;
+  padding: 3rem 1.4rem 1.8rem;
   text-align: center;
   transition: transform 0.2s, border-color 0.2s;
 }
 .car-card:hover { transform: translateY(-4px); border-color: var(--gold); }
-.car-card img { width: 100%; max-width: 240px; margin: 0 auto 1.2rem; }
+.car-card { display: flex; flex-direction: column; }
+.car-photo { margin: 0 0 1.2rem; }
+.car-photo img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  background: #222;
+}
+.car-photo img.fallback { object-fit: contain; padding: 1.5rem; }
+.car-photo figcaption { margin-top: 0.4rem; font-size: 0.7rem; text-align: right; }
+.car-photo figcaption a { color: var(--muted); }
+.book-car { margin-top: auto; align-self: center; }
+.car-price { margin-bottom: 1.2rem; }
 .car-card h3 { font-family: "Cinzel", Georgia, serif; color: var(--gold-light); font-size: 1.4rem; margin-bottom: 0.5rem; }
 .car-card p { color: var(--muted); }
 .seat-badge {
   position: absolute;
+  z-index: 1;
   top: 1rem;
   right: 1rem;
   padding: 0.25rem 0.8rem;
