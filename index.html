@@ -22,6 +22,7 @@
       <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true"><span></span></label>
       <nav class="nav-links">
         <a href="#fares">Fares</a>
+        <a href="#fleet">Fleet</a>
         <a href="#why-us">Why Us</a>
         <a href="#contact">Contact</a>
         <a href="tel:+447849999954" class="btn btn-small">Call 07849 999954</a>
@@ -66,6 +67,35 @@
           </ul>
         </div>
         <p class="fare-note">All prices are one way from Peterborough. Need a return trip or another destination? <a href="#contact">Ask us for a quote</a>.</p>
+      </div>
+    </section>
+
+    <!-- Fleet -->
+    <section id="fleet" class="section fleet">
+      <div class="container">
+        <h2 class="section-title">Our Fleet</h2>
+        <p class="section-intro">Comfortable 5 and 7 seater cars at great prices, for solo travellers, couples, families and groups.</p>
+        <div class="fleet-grid">
+          <article class="car-card">
+            <span class="seat-badge">5 Seater</span>
+            <img src="images/car-saloon.svg" alt="Illustration of a saloon car" width="220" height="100">
+            <h3>Toyota Corolla</h3>
+            <p>Smooth, quiet saloon. Ideal for up to 4 passengers and their luggage.</p>
+          </article>
+          <article class="car-card">
+            <span class="seat-badge">7 Seater</span>
+            <img src="images/car-mpv.svg" alt="Illustration of a people carrier" width="220" height="100">
+            <h3>Honda Stepwagon</h3>
+            <p>Spacious people carrier. Perfect for families and small groups.</p>
+          </article>
+          <article class="car-card">
+            <span class="seat-badge">7 Seater</span>
+            <img src="images/car-mpv.svg" alt="Illustration of a people carrier" width="220" height="100">
+            <h3>Toyota Voxy</h3>
+            <p>Roomy 7 seater with plenty of space for groups and extra bags.</p>
+          </article>
+        </div>
+        <p class="fare-note">Not sure which car you need? <a href="#contact">Tell us your group size</a> and we will suggest the best option.</p>
       </div>
     </section>
 
@@ -153,6 +183,15 @@
               <label for="date">Travel date</label>
               <input type="date" id="date" name="Travel date">
             </div>
+          </div>
+          <div class="form-row">
+            <label for="car">Car size</label>
+            <select id="car" name="Car size">
+              <option value="">Choose a car size</option>
+              <option>5 seater (Toyota Corolla)</option>
+              <option>7 seater (Honda Stepwagon / Toyota Voxy)</option>
+              <option>Not sure</option>
+            </select>
           </div>
           <div class="form-row">
             <label for="message">Message</label>

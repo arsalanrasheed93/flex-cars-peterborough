@@ -31,3 +31,9 @@ To change the destination address, edit the form's `action` in `index.html`.
 2. **Settings → Pages**: Source "Deploy from a branch", branch `main`, folder `/ (root)`, Save.
 3. The site appears at `https://arsalanrasheed93.github.io/flex-cars-peterborough/` within a minute or two.
 4. Optional: add your own domain (e.g. flexcarspeterborough.co.uk) under Settings → Pages → Custom domain.
+
+## Fleet pictures
+
+The fleet section uses gold illustrations (`images/car-saloon.svg`, `images/car-mpv.svg`).
+To show real photos of your own cars, add them to `images/` (e.g. `corolla.jpg`) and change the matching
+`<img src="...">` in the `id="fleet"` section of `index.html`.

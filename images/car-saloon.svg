@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 100" role="img" aria-label="5 seater saloon car">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7e39c"/><stop offset=".45" stop-color="#d4af37"/><stop offset="1" stop-color="#a9822a"/>
+    </linearGradient>
+  </defs>
+  <path d="M8 70 L8 58 Q10 50 24 47 L62 42 Q80 24 108 22 L140 22 Q162 24 178 42 L200 46 Q212 49 212 60 L212 70 Z" fill="#111" stroke="url(#g)" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M70 43 Q86 29 106 28 L110 28 L110 43 Z" fill="#2a2a2a" stroke="url(#g)" stroke-width="2"/>
+  <path d="M116 28 L138 28 Q156 30 168 43 L116 43 Z" fill="#2a2a2a" stroke="url(#g)" stroke-width="2"/>
+  <line x1="20" y1="56" x2="205" y2="56" stroke="url(#g)" stroke-width="1.5" opacity=".7"/>
+  <circle cx="55" cy="72" r="14" fill="#0b0b0b" stroke="url(#g)" stroke-width="4"/>
+  <circle cx="55" cy="72" r="5" fill="url(#g)"/>
+  <circle cx="170" cy="72" r="14" fill="#0b0b0b" stroke="url(#g)" stroke-width="4"/>
+  <circle cx="170" cy="72" r="5" fill="url(#g)"/>
+  <rect x="196" y="50" width="12" height="5" rx="2" fill="url(#g)"/>
+</svg>
